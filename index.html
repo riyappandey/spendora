@@ -1,0 +1,9 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>Spendora - AI Financial Intelligence</title>
+<link rel="stylesheet" href="https://unpkg.com/@stlite/mountable/build/stlite.css"/>
+</head><body><div id="root"></div>
+<script src="https://unpkg.com/@stlite/mountable/build/stlite.js"></script>
+<script>stlite.mount({"entrypoint": "app.py", "requirements": ["pandas", "numpy", "scikit-learn", "altair"], "streamlitConfig": {"theme.base": "dark", "theme.primaryColor": "#7C3AED", "theme.backgroundColor": "#09090F", "theme.secondaryBackgroundColor": "#151520", "theme.textColor": "#FFFFFF"}, "files": {"app.py": {"url": "app.py"}, "build_stlite.py": {"url": "build_stlite.py"}, "core/__init__.py": {"url": "core/__init__.py"}, "core/detection.py": {"url": "core/detection.py"}, "core/forecasting.py": {"url": "core/forecasting.py"}, "core/insights.py": {"url": "core/insights.py"}, "core/models.py": {"url": "core/models.py"}, "core/pipeline.py": {"url": "core/pipeline.py"}, "core/validation.py": {"url": "core/validation.py"}, "data/sample_transactions.csv": {"url": "data/sample_transactions.csv"}, "ui/__init__.py": {"url": "ui/__init__.py"}, "ui/components.py": {"url": "ui/components.py"}, "ui/theme.py": {"url": "ui/theme.py"}, "views/__init__.py": {"url": "views/__init__.py"}, "views/anomalies.py": {"url": "views/anomalies.py"}, "views/dashboard.py": {"url": "views/dashboard.py"}, "views/forecasting.py": {"url": "views/forecasting.py"}, "views/settings.py": {"url": "views/settings.py"}, "views/transactions.py": {"url": "views/transactions.py"}}}, document.getElementById("root"));</script>
+</body></html>
