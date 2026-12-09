@@ -1,0 +1,580 @@
+id,date,merchant,category,amount,description
+TX-0001,2025-01-01,ConEdison Electric,Utilities,94.5,Utilities purchase at ConEdison Electric
+TX-0002,2025-01-01,FiberNet ISP,Utilities,63.48,Utilities purchase at FiberNet ISP
+TX-0003,2025-01-01,Oakwood Properties,Rent,1650.0,Rent purchase at Oakwood Properties
+TX-0004,2025-01-02,Metro Transit,Travel,26.82,Travel purchase at Metro Transit
+TX-0005,2025-01-03,Amtrak Rail,Travel,66.87,Travel purchase at Amtrak Rail
+TX-0006,2025-01-03,Green Bowl,Dining,39.69,Dining purchase at Green Bowl
+TX-0007,2025-01-03,Whole Foods Market,Groceries,100.45,Groceries purchase at Whole Foods Market
+TX-0008,2025-01-04,Amazon Marketplace,Shopping,28.54,Shopping purchase at Amazon Marketplace
+TX-0009,2025-01-04,City Bistro,Dining,39.36,Dining purchase at City Bistro
+TX-0010,2025-01-04,Target,Shopping,49.68,Shopping purchase at Target
+TX-0011,2025-01-04,Target,Shopping,115.15,Shopping purchase at Target
+TX-0012,2025-01-05,Blue Bottle Coffee,Dining,34.0,Dining purchase at Blue Bottle Coffee
+TX-0013,2025-01-05,FreshMart,Groceries,131.85,Groceries purchase at FreshMart
+TX-0014,2025-01-05,Uber Rides,Travel,54.27,Travel purchase at Uber Rides
+TX-0015,2025-01-05,Uniqlo,Shopping,71.98,Shopping purchase at Uniqlo
+TX-0016,2025-01-05,Wellness Clinic,Health,36.69,Health purchase at Wellness Clinic
+TX-0017,2025-01-06,FreshMart,Groceries,60.04,Groceries purchase at FreshMart
+TX-0018,2025-01-08,Amtrak Rail,Travel,61.52,Travel purchase at Amtrak Rail
+TX-0019,2025-01-08,CVS Pharmacy,Health,57.76,Health purchase at CVS Pharmacy
+TX-0020,2025-01-08,Noodle House,Dining,21.55,Dining purchase at Noodle House
+TX-0021,2025-01-08,StreamFlix,Subscriptions,47.12,Subscriptions purchase at StreamFlix
+TX-0022,2025-01-09,CloudDrive Pro,Subscriptions,40.3,Subscriptions purchase at CloudDrive Pro
+TX-0023,2025-01-09,Dental Care Plus,Health,24.0,Health purchase at Dental Care Plus
+TX-0024,2025-01-09,Metro Water & Sewer,Utilities,132.27,Utilities purchase at Metro Water & Sewer
+TX-0025,2025-01-09,Noodle House,Dining,21.02,Dining purchase at Noodle House
+TX-0026,2025-01-09,SpotTune Music,Subscriptions,16.61,Subscriptions purchase at SpotTune Music
+TX-0027,2025-01-10,FitClub Gym,Subscriptions,25.35,Subscriptions purchase at FitClub Gym
+TX-0028,2025-01-11,Blue Bottle Coffee,Dining,50.17,Dining purchase at Blue Bottle Coffee
+TX-0029,2025-01-11,Trader Joe's,Groceries,117.81,Groceries purchase at Trader Joe's
+TX-0030,2025-01-14,Whole Foods Market,Groceries,44.19,Groceries purchase at Whole Foods Market
+TX-0031,2025-01-15,Noodle House,Dining,56.16,Dining purchase at Noodle House
+TX-0032,2025-01-15,Trader Joe's,Groceries,104.26,Groceries purchase at Trader Joe's
+TX-0033,2025-01-18,City Bistro,Dining,44.71,Dining purchase at City Bistro
+TX-0034,2025-01-18,FreshMart,Groceries,99.27,Groceries purchase at FreshMart
+TX-0035,2025-01-18,Uber Rides,Travel,61.06,Travel purchase at Uber Rides
+TX-0036,2025-01-20,Noodle House,Dining,30.87,Dining purchase at Noodle House
+TX-0037,2025-01-24,Green Bowl,Dining,57.46,Dining purchase at Green Bowl
+TX-0038,2025-01-24,Whole Foods Market,Groceries,124.63,Groceries purchase at Whole Foods Market
+TX-0039,2025-01-25,Green Bowl,Dining,49.9,Dining purchase at Green Bowl
+TX-0040,2025-01-25,Trader Joe's,Groceries,42.25,Groceries purchase at Trader Joe's
+TX-0041,2025-01-26,Amazon Marketplace,Shopping,57.36,Shopping purchase at Amazon Marketplace
+TX-0042,2025-01-26,Blue Bottle Coffee,Dining,14.4,Dining purchase at Blue Bottle Coffee
+TX-0043,2025-01-26,Whole Foods Market,Groceries,72.39,Groceries purchase at Whole Foods Market
+TX-0044,2025-01-27,City Bistro,Dining,29.57,Dining purchase at City Bistro
+TX-0045,2025-01-29,Amazon Marketplace,Shopping,101.12,Shopping purchase at Amazon Marketplace
+TX-0046,2025-01-30,City Bistro,Dining,58.96,Dining purchase at City Bistro
+TX-0047,2025-01-31,FreshMart,Groceries,56.88,Groceries purchase at FreshMart
+TX-0048,2025-01-31,Uniqlo,Shopping,51.9,Shopping purchase at Uniqlo
+TX-0049,2025-02-01,Oakwood Properties,Rent,1650.0,Rent purchase at Oakwood Properties
+TX-0050,2025-02-02,Blue Bottle Coffee,Dining,40.76,Dining purchase at Blue Bottle Coffee
+TX-0051,2025-02-02,CVS Pharmacy,Health,71.68,Health purchase at CVS Pharmacy
+TX-0052,2025-02-03,ConEdison Electric,Utilities,121.45,Utilities purchase at ConEdison Electric
+TX-0053,2025-02-03,Metro Water & Sewer,Utilities,97.73,Utilities purchase at Metro Water & Sewer
+TX-0054,2025-02-03,Noodle House,Dining,18.78,Dining purchase at Noodle House
+TX-0055,2025-02-04,Amazon Marketplace,Shopping,103.54,Shopping purchase at Amazon Marketplace
+TX-0056,2025-02-04,Target,Shopping,102.04,Shopping purchase at Target
+TX-0057,2025-02-05,Noodle House,Dining,23.49,Dining purchase at Noodle House
+TX-0058,2025-02-05,StreamFlix,Subscriptions,17.69,Subscriptions purchase at StreamFlix
+TX-0059,2025-02-05,Uber Rides,Travel,55.11,Travel purchase at Uber Rides
+TX-0060,2025-02-06,City Bistro,Dining,32.19,Dining purchase at City Bistro
+TX-0061,2025-02-06,FreshMart,Groceries,55.81,Groceries purchase at FreshMart
+TX-0062,2025-02-07,FitClub Gym,Subscriptions,35.11,Subscriptions purchase at FitClub Gym
+TX-0063,2025-02-08,Trader Joe's,Groceries,83.2,Groceries purchase at Trader Joe's
+TX-0064,2025-02-08,Uniqlo,Shopping,109.91,Shopping purchase at Uniqlo
+TX-0065,2025-02-09,Blue Bottle Coffee,Dining,66.55,Dining purchase at Blue Bottle Coffee
+TX-0066,2025-02-09,Green Bowl,Dining,45.92,Dining purchase at Green Bowl
+TX-0067,2025-02-10,FreshMart,Groceries,127.65,Groceries purchase at FreshMart
+TX-0068,2025-02-11,Amtrak Rail,Travel,88.05,Travel purchase at Amtrak Rail
+TX-0069,2025-02-11,Trader Joe's,Groceries,50.04,Groceries purchase at Trader Joe's
+TX-0070,2025-02-12,City Bistro,Dining,56.94,Dining purchase at City Bistro
+TX-0071,2025-02-13,Blue Bottle Coffee,Dining,55.62,Dining purchase at Blue Bottle Coffee
+TX-0072,2025-02-13,City Bistro,Dining,46.46,Dining purchase at City Bistro
+TX-0073,2025-02-13,Green Bowl,Dining,46.09,Dining purchase at Green Bowl
+TX-0074,2025-02-14,CloudDrive Pro,Subscriptions,28.4,Subscriptions purchase at CloudDrive Pro
+TX-0075,2025-02-14,Metro Transit,Travel,91.3,Travel purchase at Metro Transit
+TX-0076,2025-02-16,Metro Transit,Travel,61.39,Travel purchase at Metro Transit
+TX-0077,2025-02-16,Wellness Clinic,Health,96.16,Health purchase at Wellness Clinic
+TX-0078,2025-02-17,Amtrak Rail,Travel,39.02,Travel purchase at Amtrak Rail
+TX-0079,2025-02-18,Uniqlo,Shopping,52.09,Shopping purchase at Uniqlo
+TX-0080,2025-02-18,Whole Foods Market,Groceries,47.06,Groceries purchase at Whole Foods Market
+TX-0081,2025-02-19,Blue Bottle Coffee,Dining,19.82,Dining purchase at Blue Bottle Coffee
+TX-0082,2025-02-19,Noodle House,Dining,48.45,Dining purchase at Noodle House
+TX-0083,2025-02-20,FreshMart,Groceries,114.9,Groceries purchase at FreshMart
+TX-0084,2025-02-20,SpotTune Music,Subscriptions,26.03,Subscriptions purchase at SpotTune Music
+TX-0085,2025-02-21,FiberNet ISP,Utilities,101.3,Utilities purchase at FiberNet ISP
+TX-0086,2025-02-21,FreshMart,Groceries,47.92,Groceries purchase at FreshMart
+TX-0087,2025-02-22,City Bistro,Dining,16.44,Dining purchase at City Bistro
+TX-0088,2025-02-24,City Bistro,Dining,53.49,Dining purchase at City Bistro
+TX-0089,2025-02-24,Uber Rides,Travel,19.9,Travel purchase at Uber Rides
+TX-0090,2025-02-26,FreshMart,Groceries,68.49,Groceries purchase at FreshMart
+TX-0091,2025-02-27,Metro Transit,Travel,58.79,Travel purchase at Metro Transit
+TX-0092,2025-02-27,Trader Joe's,Groceries,64.55,Groceries purchase at Trader Joe's
+TX-0093,2025-02-27,Uniqlo,Shopping,37.84,Shopping purchase at Uniqlo
+TX-0094,2025-02-28,Whole Foods Market,Groceries,82.57,Groceries purchase at Whole Foods Market
+TX-0095,2025-03-01,Amtrak Rail,Travel,65.43,Travel purchase at Amtrak Rail
+TX-0096,2025-03-01,FreshMart,Groceries,62.85,Groceries purchase at FreshMart
+TX-0097,2025-03-01,FreshMart,Groceries,104.63,Groceries purchase at FreshMart
+TX-0098,2025-03-01,Oakwood Properties,Rent,1650.0,Rent purchase at Oakwood Properties
+TX-0099,2025-03-01,Whole Foods Market,Groceries,121.46,Groceries purchase at Whole Foods Market
+TX-0100,2025-03-02,Whole Foods Market,Groceries,69.74,Groceries purchase at Whole Foods Market
+TX-0101,2025-03-03,Trader Joe's,Groceries,127.39,Groceries purchase at Trader Joe's
+TX-0102,2025-03-04,Blue Bottle Coffee,Dining,30.98,Dining purchase at Blue Bottle Coffee
+TX-0103,2025-03-04,Trader Joe's,Groceries,70.29,Groceries purchase at Trader Joe's
+TX-0104,2025-03-04,Uber Rides,Travel,51.48,Travel purchase at Uber Rides
+TX-0105,2025-03-06,FitClub Gym,Subscriptions,28.33,Subscriptions purchase at FitClub Gym
+TX-0106,2025-03-06,Green Bowl,Dining,21.63,Dining purchase at Green Bowl
+TX-0107,2025-03-06,SpotTune Music,Subscriptions,13.94,Subscriptions purchase at SpotTune Music
+TX-0108,2025-03-08,Blue Bottle Coffee,Dining,21.07,Dining purchase at Blue Bottle Coffee
+TX-0109,2025-03-09,Amazon Marketplace,Shopping,119.43,Shopping purchase at Amazon Marketplace
+TX-0110,2025-03-10,FiberNet ISP,Utilities,83.13,Utilities purchase at FiberNet ISP
+TX-0111,2025-03-11,Uniqlo,Shopping,96.96,Shopping purchase at Uniqlo
+TX-0112,2025-03-12,ConEdison Electric,Utilities,130.81,Utilities purchase at ConEdison Electric
+TX-0113,2025-03-12,Trader Joe's,Groceries,125.78,Groceries purchase at Trader Joe's
+TX-0114,2025-03-13,Blue Bottle Coffee,Dining,50.99,Dining purchase at Blue Bottle Coffee
+TX-0115,2025-03-13,Trader Joe's,Groceries,48.3,Groceries purchase at Trader Joe's
+TX-0116,2025-03-14,Blue Bottle Coffee,Dining,18.5,Planted duplicate base charge
+TX-0117,2025-03-14,Blue Bottle Coffee,Dining,18.5,Planted duplicate #1 (same-day double charge)
+TX-0118,2025-03-14,Wellness Clinic,Health,100.7,Health purchase at Wellness Clinic
+TX-0119,2025-03-15,Amtrak Rail,Travel,27.04,Travel purchase at Amtrak Rail
+TX-0120,2025-03-16,City Bistro,Dining,22.29,Dining purchase at City Bistro
+TX-0121,2025-03-16,City Bistro,Dining,30.18,Dining purchase at City Bistro
+TX-0122,2025-03-16,CloudDrive Pro,Subscriptions,46.79,Subscriptions purchase at CloudDrive Pro
+TX-0123,2025-03-16,Green Bowl,Dining,25.38,Dining purchase at Green Bowl
+TX-0124,2025-03-16,Noodle House,Dining,15.11,Dining purchase at Noodle House
+TX-0125,2025-03-17,Uniqlo,Shopping,96.62,Shopping purchase at Uniqlo
+TX-0126,2025-03-19,Green Bowl,Dining,53.9,Dining purchase at Green Bowl
+TX-0127,2025-03-20,StreamFlix,Subscriptions,21.72,Subscriptions purchase at StreamFlix
+TX-0128,2025-03-22,City Bistro,Dining,52.73,Dining purchase at City Bistro
+TX-0129,2025-03-23,City Bistro,Dining,65.63,Dining purchase at City Bistro
+TX-0130,2025-03-23,FreshMart,Groceries,64.98,Groceries purchase at FreshMart
+TX-0131,2025-03-24,FreshMart,Groceries,127.66,Groceries purchase at FreshMart
+TX-0132,2025-03-25,Blue Bottle Coffee,Dining,21.58,Dining purchase at Blue Bottle Coffee
+TX-0133,2025-03-25,Blue Bottle Coffee,Dining,68.07,Dining purchase at Blue Bottle Coffee
+TX-0134,2025-03-26,Target,Shopping,53.0,Shopping purchase at Target
+TX-0135,2025-03-27,Amazon Marketplace,Shopping,69.66,Shopping purchase at Amazon Marketplace
+TX-0136,2025-03-27,Metro Transit,Travel,29.5,Travel purchase at Metro Transit
+TX-0137,2025-03-28,Whole Foods Market,Groceries,56.72,Groceries purchase at Whole Foods Market
+TX-0138,2025-03-29,CVS Pharmacy,Health,81.27,Health purchase at CVS Pharmacy
+TX-0139,2025-03-29,Noodle House,Dining,49.39,Dining purchase at Noodle House
+TX-0140,2025-03-29,Uber Rides,Travel,80.31,Travel purchase at Uber Rides
+TX-0141,2025-03-30,Green Bowl,Dining,15.71,Dining purchase at Green Bowl
+TX-0142,2025-03-30,Metro Transit,Travel,81.85,Travel purchase at Metro Transit
+TX-0143,2025-03-30,Metro Water & Sewer,Utilities,144.14,Utilities purchase at Metro Water & Sewer
+TX-0144,2025-03-31,Whole Foods Market,Groceries,127.48,Groceries purchase at Whole Foods Market
+TX-0145,2025-04-01,Oakwood Properties,Rent,1650.0,Rent purchase at Oakwood Properties
+TX-0146,2025-04-02,City Bistro,Dining,43.8,Dining purchase at City Bistro
+TX-0147,2025-04-02,FreshMart,Groceries,64.43,Groceries purchase at FreshMart
+TX-0148,2025-04-02,FreshMart,Groceries,98.77,Groceries purchase at FreshMart
+TX-0149,2025-04-02,SpotTune Music,Subscriptions,17.88,Subscriptions purchase at SpotTune Music
+TX-0150,2025-04-02,Trader Joe's,Groceries,78.92,Groceries purchase at Trader Joe's
+TX-0151,2025-04-03,Dental Care Plus,Health,30.5,Health purchase at Dental Care Plus
+TX-0152,2025-04-04,CVS Pharmacy,Health,78.8,Health purchase at CVS Pharmacy
+TX-0153,2025-04-04,FreshMart,Groceries,56.92,Groceries purchase at FreshMart
+TX-0154,2025-04-04,Green Bowl,Dining,17.41,Dining purchase at Green Bowl
+TX-0155,2025-04-05,FreshMart,Groceries,54.8,Groceries purchase at FreshMart
+TX-0156,2025-04-05,Trader Joe's,Groceries,56.0,Groceries purchase at Trader Joe's
+TX-0157,2025-04-06,Amtrak Rail,Travel,42.33,Travel purchase at Amtrak Rail
+TX-0158,2025-04-06,FitClub Gym,Subscriptions,24.01,Subscriptions purchase at FitClub Gym
+TX-0159,2025-04-06,Uniqlo,Shopping,50.01,Shopping purchase at Uniqlo
+TX-0160,2025-04-07,Metro Transit,Travel,47.97,Travel purchase at Metro Transit
+TX-0161,2025-04-08,City Bistro,Dining,22.32,Dining purchase at City Bistro
+TX-0162,2025-04-08,Green Bowl,Dining,59.37,Dining purchase at Green Bowl
+TX-0163,2025-04-08,Trader Joe's,Groceries,81.2,Groceries purchase at Trader Joe's
+TX-0164,2025-04-09,Blue Bottle Coffee,Dining,35.41,Dining purchase at Blue Bottle Coffee
+TX-0165,2025-04-09,ConEdison Electric,Utilities,80.09,Utilities purchase at ConEdison Electric
+TX-0166,2025-04-09,Trader Joe's,Groceries,41.49,Groceries purchase at Trader Joe's
+TX-0167,2025-04-10,FreshMart,Groceries,124.9,Groceries purchase at FreshMart
+TX-0168,2025-04-11,Amtrak Rail,Travel,48.92,Travel purchase at Amtrak Rail
+TX-0169,2025-04-13,Green Bowl,Dining,20.05,Dining purchase at Green Bowl
+TX-0170,2025-04-14,City Bistro,Dining,37.83,Dining purchase at City Bistro
+TX-0171,2025-04-14,Metro Water & Sewer,Utilities,79.05,Utilities purchase at Metro Water & Sewer
+TX-0172,2025-04-15,Target,Shopping,121.74,Shopping purchase at Target
+TX-0173,2025-04-16,Uber Rides,Travel,44.77,Travel purchase at Uber Rides
+TX-0174,2025-04-17,Amazon Marketplace,Shopping,127.0,Shopping purchase at Amazon Marketplace
+TX-0175,2025-04-18,Green Bowl,Dining,50.45,Dining purchase at Green Bowl
+TX-0176,2025-04-18,Uniqlo,Shopping,128.45,Shopping purchase at Uniqlo
+TX-0177,2025-04-19,Green Bowl,Dining,22.03,Dining purchase at Green Bowl
+TX-0178,2025-04-20,Uniqlo,Shopping,89.37,Shopping purchase at Uniqlo
+TX-0179,2025-04-20,Wellness Clinic,Health,88.95,Health purchase at Wellness Clinic
+TX-0180,2025-04-21,FreshMart,Groceries,90.07,Groceries purchase at FreshMart
+TX-0181,2025-04-23,StreamFlix,Subscriptions,16.36,Subscriptions purchase at StreamFlix
+TX-0182,2025-04-23,Target,Shopping,60.23,Shopping purchase at Target
+TX-0183,2025-04-24,Amtrak Rail,Travel,91.75,Travel purchase at Amtrak Rail
+TX-0184,2025-04-24,City Bistro,Dining,50.28,Dining purchase at City Bistro
+TX-0185,2025-04-25,Noodle House,Dining,43.27,Dining purchase at Noodle House
+TX-0186,2025-04-26,Green Bowl,Dining,65.0,Dining purchase at Green Bowl
+TX-0187,2025-04-26,Uber Rides,Travel,44.84,Travel purchase at Uber Rides
+TX-0188,2025-04-27,CloudDrive Pro,Subscriptions,34.6,Subscriptions purchase at CloudDrive Pro
+TX-0189,2025-04-27,Noodle House,Dining,61.13,Dining purchase at Noodle House
+TX-0190,2025-04-27,Trader Joe's,Groceries,57.61,Groceries purchase at Trader Joe's
+TX-0191,2025-04-28,Whole Foods Market,Groceries,131.92,Groceries purchase at Whole Foods Market
+TX-0192,2025-04-30,FiberNet ISP,Utilities,133.12,Utilities purchase at FiberNet ISP
+TX-0193,2025-04-30,Green Bowl,Dining,40.39,Dining purchase at Green Bowl
+TX-0194,2025-05-01,FreshMart,Groceries,87.19,Groceries purchase at FreshMart
+TX-0195,2025-05-01,Oakwood Properties,Rent,1650.0,Rent purchase at Oakwood Properties
+TX-0196,2025-05-01,Target,Shopping,104.55,Shopping purchase at Target
+TX-0197,2025-05-01,Wellness Clinic,Health,83.58,Health purchase at Wellness Clinic
+TX-0198,2025-05-02,Noodle House,Dining,15.37,Dining purchase at Noodle House
+TX-0199,2025-05-03,City Bistro,Dining,61.38,Dining purchase at City Bistro
+TX-0200,2025-05-03,FreshMart,Groceries,118.54,Groceries purchase at FreshMart
+TX-0201,2025-05-04,Amazon Marketplace,Shopping,146.61,Shopping purchase at Amazon Marketplace
+TX-0202,2025-05-04,Blue Bottle Coffee,Dining,47.96,Dining purchase at Blue Bottle Coffee
+TX-0203,2025-05-04,FreshMart,Groceries,106.7,Groceries purchase at FreshMart
+TX-0204,2025-05-04,Noodle House,Dining,45.97,Dining purchase at Noodle House
+TX-0205,2025-05-05,Green Bowl,Dining,67.65,Dining purchase at Green Bowl
+TX-0206,2025-05-06,FiberNet ISP,Utilities,113.64,Utilities purchase at FiberNet ISP
+TX-0207,2025-05-08,Amazon Marketplace,Shopping,43.44,Shopping purchase at Amazon Marketplace
+TX-0208,2025-05-09,City Bistro,Dining,32.47,Dining purchase at City Bistro
+TX-0209,2025-05-09,Green Bowl,Dining,50.73,Dining purchase at Green Bowl
+TX-0210,2025-05-10,Noodle House,Dining,23.04,Dining purchase at Noodle House
+TX-0211,2025-05-13,Amtrak Rail,Travel,89.81,Travel purchase at Amtrak Rail
+TX-0212,2025-05-13,Whole Foods Market,Groceries,73.74,Groceries purchase at Whole Foods Market
+TX-0213,2025-05-14,City Bistro,Dining,40.62,Dining purchase at City Bistro
+TX-0214,2025-05-14,Metro Transit,Travel,43.23,Travel purchase at Metro Transit
+TX-0215,2025-05-16,Uber Rides,Travel,81.91,Travel purchase at Uber Rides
+TX-0216,2025-05-17,ConEdison Electric,Utilities,70.6,Utilities purchase at ConEdison Electric
+TX-0217,2025-05-17,FreshMart,Groceries,89.85,Groceries purchase at FreshMart
+TX-0218,2025-05-17,Whole Foods Market,Groceries,57.24,Groceries purchase at Whole Foods Market
+TX-0219,2025-05-18,City Bistro,Dining,36.36,Dining purchase at City Bistro
+TX-0220,2025-05-18,FreshMart,Groceries,117.48,Groceries purchase at FreshMart
+TX-0221,2025-05-19,City Bistro,Dining,35.97,Dining purchase at City Bistro
+TX-0222,2025-05-19,FreshMart,Groceries,51.73,Groceries purchase at FreshMart
+TX-0223,2025-05-20,Blue Bottle Coffee,Dining,35.28,Dining purchase at Blue Bottle Coffee
+TX-0224,2025-05-20,Trader Joe's,Groceries,97.25,Groceries purchase at Trader Joe's
+TX-0225,2025-05-20,Whole Foods Market,Groceries,1890.0,Planted extreme outlier #1 (Groceries)
+TX-0226,2025-05-21,FreshMart,Groceries,117.34,Groceries purchase at FreshMart
+TX-0227,2025-05-21,Green Bowl,Dining,55.29,Dining purchase at Green Bowl
+TX-0228,2025-05-21,Uniqlo,Shopping,37.1,Shopping purchase at Uniqlo
+TX-0229,2025-05-22,Metro Transit,Travel,86.4,Travel purchase at Metro Transit
+TX-0230,2025-05-22,Uniqlo,Shopping,29.7,Shopping purchase at Uniqlo
+TX-0231,2025-05-23,FitClub Gym,Subscriptions,16.16,Subscriptions purchase at FitClub Gym
+TX-0232,2025-05-25,CVS Pharmacy,Health,41.34,Health purchase at CVS Pharmacy
+TX-0233,2025-05-25,SpotTune Music,Subscriptions,22.14,Subscriptions purchase at SpotTune Music
+TX-0234,2025-05-25,StreamFlix,Subscriptions,42.1,Subscriptions purchase at StreamFlix
+TX-0235,2025-05-25,Whole Foods Market,Groceries,134.49,Groceries purchase at Whole Foods Market
+TX-0236,2025-05-27,Green Bowl,Dining,21.38,Dining purchase at Green Bowl
+TX-0237,2025-05-29,Amtrak Rail,Travel,27.79,Travel purchase at Amtrak Rail
+TX-0238,2025-05-29,Dental Care Plus,Health,26.39,Health purchase at Dental Care Plus
+TX-0239,2025-05-30,Green Bowl,Dining,58.83,Dining purchase at Green Bowl
+TX-0240,2025-05-30,Metro Water & Sewer,Utilities,148.08,Utilities purchase at Metro Water & Sewer
+TX-0241,2025-05-31,CloudDrive Pro,Subscriptions,48.27,Subscriptions purchase at CloudDrive Pro
+TX-0242,2025-06-01,ConEdison Electric,Utilities,63.23,Utilities purchase at ConEdison Electric
+TX-0243,2025-06-01,Metro Water & Sewer,Utilities,116.11,Utilities purchase at Metro Water & Sewer
+TX-0244,2025-06-01,Oakwood Properties,Rent,1650.0,Rent purchase at Oakwood Properties
+TX-0245,2025-06-02,SpotTune Music,Subscriptions,48.12,Subscriptions purchase at SpotTune Music
+TX-0246,2025-06-02,Trader Joe's,Groceries,58.08,Groceries purchase at Trader Joe's
+TX-0247,2025-06-02,Whole Foods Market,Groceries,131.19,Groceries purchase at Whole Foods Market
+TX-0248,2025-06-04,Blue Bottle Coffee,Dining,22.52,Dining purchase at Blue Bottle Coffee
+TX-0249,2025-06-04,FitClub Gym,Subscriptions,39.36,Subscriptions purchase at FitClub Gym
+TX-0250,2025-06-04,FreshMart,Groceries,92.16,Groceries purchase at FreshMart
+TX-0251,2025-06-04,Trader Joe's,Groceries,105.06,Groceries purchase at Trader Joe's
+TX-0252,2025-06-04,Wellness Clinic,Health,70.3,Health purchase at Wellness Clinic
+TX-0253,2025-06-05,Blue Bottle Coffee,Dining,43.94,Dining purchase at Blue Bottle Coffee
+TX-0254,2025-06-05,Metro Transit,Travel,65.8,Travel purchase at Metro Transit
+TX-0255,2025-06-05,Uber Rides,Travel,36.84,Travel purchase at Uber Rides
+TX-0256,2025-06-06,Target,Shopping,102.81,Shopping purchase at Target
+TX-0257,2025-06-08,CloudDrive Pro,Subscriptions,43.28,Subscriptions purchase at CloudDrive Pro
+TX-0258,2025-06-08,Green Bowl,Dining,32.09,Dining purchase at Green Bowl
+TX-0259,2025-06-08,Noodle House,Dining,47.6,Dining purchase at Noodle House
+TX-0260,2025-06-08,Noodle House,Dining,68.68,Dining purchase at Noodle House
+TX-0261,2025-06-08,Uniqlo,Shopping,93.44,Shopping purchase at Uniqlo
+TX-0262,2025-06-09,Trader Joe's,Groceries,103.16,Groceries purchase at Trader Joe's
+TX-0263,2025-06-09,Uber Rides,Travel,57.78,Travel purchase at Uber Rides
+TX-0264,2025-06-10,Metro Transit,Travel,45.0,Planted duplicate base charge
+TX-0265,2025-06-12,Blue Bottle Coffee,Dining,41.09,Dining purchase at Blue Bottle Coffee
+TX-0266,2025-06-12,Metro Transit,Travel,45.0,Planted duplicate #2 (2 days later)
+TX-0267,2025-06-13,Amtrak Rail,Travel,67.1,Travel purchase at Amtrak Rail
+TX-0268,2025-06-13,Noodle House,Dining,54.9,Dining purchase at Noodle House
+TX-0269,2025-06-16,Target,Shopping,89.0,Shopping purchase at Target
+TX-0270,2025-06-17,Amazon Marketplace,Shopping,112.07,Shopping purchase at Amazon Marketplace
+TX-0271,2025-06-17,Target,Shopping,106.03,Shopping purchase at Target
+TX-0272,2025-06-19,City Bistro,Dining,49.81,Dining purchase at City Bistro
+TX-0273,2025-06-19,Metro Transit,Travel,22.02,Travel purchase at Metro Transit
+TX-0274,2025-06-20,Green Bowl,Dining,23.15,Dining purchase at Green Bowl
+TX-0275,2025-06-20,Metro Transit,Travel,52.69,Travel purchase at Metro Transit
+TX-0276,2025-06-20,Uniqlo,Shopping,65.05,Shopping purchase at Uniqlo
+TX-0277,2025-06-21,City Bistro,Dining,41.98,Dining purchase at City Bistro
+TX-0278,2025-06-22,Trader Joe's,Groceries,59.15,Groceries purchase at Trader Joe's
+TX-0279,2025-06-23,CVS Pharmacy,Health,106.0,Health purchase at CVS Pharmacy
+TX-0280,2025-06-23,Whole Foods Market,Groceries,56.24,Groceries purchase at Whole Foods Market
+TX-0281,2025-06-23,Whole Foods Market,Groceries,113.27,Groceries purchase at Whole Foods Market
+TX-0282,2025-06-25,StreamFlix,Subscriptions,45.13,Subscriptions purchase at StreamFlix
+TX-0283,2025-06-25,Whole Foods Market,Groceries,44.41,Groceries purchase at Whole Foods Market
+TX-0284,2025-06-26,FreshMart,Groceries,60.13,Groceries purchase at FreshMart
+TX-0285,2025-06-26,Trader Joe's,Groceries,61.03,Groceries purchase at Trader Joe's
+TX-0286,2025-06-28,Dental Care Plus,Health,71.85,Health purchase at Dental Care Plus
+TX-0287,2025-06-29,City Bistro,Dining,32.28,Dining purchase at City Bistro
+TX-0288,2025-06-30,City Bistro,Dining,59.72,Dining purchase at City Bistro
+TX-0289,2025-06-30,FiberNet ISP,Utilities,81.06,Utilities purchase at FiberNet ISP
+TX-0290,2025-06-30,Trader Joe's,Groceries,103.65,Groceries purchase at Trader Joe's
+TX-0291,2025-07-01,Oakwood Properties,Rent,1650.0,Rent purchase at Oakwood Properties
+TX-0292,2025-07-01,Wellness Clinic,Health,110.12,Health purchase at Wellness Clinic
+TX-0293,2025-07-02,City Bistro,Dining,42.18,Dining purchase at City Bistro
+TX-0294,2025-07-06,City Bistro,Dining,63.42,Dining purchase at City Bistro
+TX-0295,2025-07-07,City Bistro,Dining,48.96,Dining purchase at City Bistro
+TX-0296,2025-07-08,Amtrak Rail,Travel,71.93,Travel purchase at Amtrak Rail
+TX-0297,2025-07-08,Green Bowl,Dining,17.59,Dining purchase at Green Bowl
+TX-0298,2025-07-09,ConEdison Electric,Utilities,89.3,Utilities purchase at ConEdison Electric
+TX-0299,2025-07-09,Uber Rides,Travel,88.93,Travel purchase at Uber Rides
+TX-0300,2025-07-10,Target,Shopping,131.62,Shopping purchase at Target
+TX-0301,2025-07-10,Trader Joe's,Groceries,42.26,Groceries purchase at Trader Joe's
+TX-0302,2025-07-10,Whole Foods Market,Groceries,81.07,Groceries purchase at Whole Foods Market
+TX-0303,2025-07-11,Blue Bottle Coffee,Dining,58.73,Dining purchase at Blue Bottle Coffee
+TX-0304,2025-07-12,FiberNet ISP,Utilities,70.14,Utilities purchase at FiberNet ISP
+TX-0305,2025-07-12,Target,Shopping,88.29,Shopping purchase at Target
+TX-0306,2025-07-12,Whole Foods Market,Groceries,53.18,Groceries purchase at Whole Foods Market
+TX-0307,2025-07-12,Whole Foods Market,Groceries,121.02,Groceries purchase at Whole Foods Market
+TX-0308,2025-07-13,Dental Care Plus,Health,83.09,Health purchase at Dental Care Plus
+TX-0309,2025-07-14,FreshMart,Groceries,129.8,Groceries purchase at FreshMart
+TX-0310,2025-07-15,Amazon Marketplace,Shopping,121.56,Shopping purchase at Amazon Marketplace
+TX-0311,2025-07-15,Blue Bottle Coffee,Dining,24.61,Dining purchase at Blue Bottle Coffee
+TX-0312,2025-07-16,City Bistro,Dining,37.73,Dining purchase at City Bistro
+TX-0313,2025-07-16,Metro Transit,Travel,26.24,Travel purchase at Metro Transit
+TX-0314,2025-07-16,StreamFlix,Subscriptions,15.64,Subscriptions purchase at StreamFlix
+TX-0315,2025-07-17,CVS Pharmacy,Health,33.49,Health purchase at CVS Pharmacy
+TX-0316,2025-07-18,FitClub Gym,Subscriptions,19.54,Subscriptions purchase at FitClub Gym
+TX-0317,2025-07-18,Uber Rides,Travel,74.62,Travel purchase at Uber Rides
+TX-0318,2025-07-19,City Bistro,Dining,920.0,Planted extreme outlier #2 (Dining)
+TX-0319,2025-07-19,Trader Joe's,Groceries,140.4,Groceries purchase at Trader Joe's
+TX-0320,2025-07-20,Blue Bottle Coffee,Dining,31.91,Dining purchase at Blue Bottle Coffee
+TX-0321,2025-07-20,FreshMart,Groceries,95.34,Groceries purchase at FreshMart
+TX-0322,2025-07-22,FreshMart,Groceries,41.85,Groceries purchase at FreshMart
+TX-0323,2025-07-22,Target,Shopping,89.03,Shopping purchase at Target
+TX-0324,2025-07-23,Uber Rides,Travel,63.83,Travel purchase at Uber Rides
+TX-0325,2025-07-23,Whole Foods Market,Groceries,117.96,Groceries purchase at Whole Foods Market
+TX-0326,2025-07-25,Amtrak Rail,Travel,24.09,Travel purchase at Amtrak Rail
+TX-0327,2025-07-25,Green Bowl,Dining,23.2,Dining purchase at Green Bowl
+TX-0328,2025-07-25,Metro Water & Sewer,Utilities,139.75,Utilities purchase at Metro Water & Sewer
+TX-0329,2025-07-26,Trader Joe's,Groceries,56.71,Groceries purchase at Trader Joe's
+TX-0330,2025-07-27,CloudDrive Pro,Subscriptions,15.01,Subscriptions purchase at CloudDrive Pro
+TX-0331,2025-07-27,SpotTune Music,Subscriptions,23.69,Subscriptions purchase at SpotTune Music
+TX-0332,2025-07-27,Uniqlo,Shopping,138.93,Shopping purchase at Uniqlo
+TX-0333,2025-07-28,Uber Rides,Travel,89.0,Travel purchase at Uber Rides
+TX-0334,2025-07-29,Blue Bottle Coffee,Dining,25.48,Dining purchase at Blue Bottle Coffee
+TX-0335,2025-07-29,Noodle House,Dining,47.19,Dining purchase at Noodle House
+TX-0336,2025-07-31,Green Bowl,Dining,63.58,Dining purchase at Green Bowl
+TX-0337,2025-07-31,Trader Joe's,Groceries,112.24,Groceries purchase at Trader Joe's
+TX-0338,2025-08-01,Oakwood Properties,Rent,1650.0,Rent purchase at Oakwood Properties
+TX-0339,2025-08-01,StreamFlix,Subscriptions,30.5,Subscriptions purchase at StreamFlix
+TX-0340,2025-08-02,Amtrak Rail,Travel,71.42,Travel purchase at Amtrak Rail
+TX-0341,2025-08-02,Green Bowl,Dining,43.84,Dining purchase at Green Bowl
+TX-0342,2025-08-03,Green Bowl,Dining,20.14,Dining purchase at Green Bowl
+TX-0343,2025-08-04,Amazon Marketplace,Shopping,137.62,Shopping purchase at Amazon Marketplace
+TX-0344,2025-08-06,CVS Pharmacy,Health,31.94,Health purchase at CVS Pharmacy
+TX-0345,2025-08-06,Delta Air Lines,Travel,980.0,Planted month-8 Travel spike flight
+TX-0346,2025-08-06,Metro Water & Sewer,Utilities,78.31,Utilities purchase at Metro Water & Sewer
+TX-0347,2025-08-07,Noodle House,Dining,62.13,Dining purchase at Noodle House
+TX-0348,2025-08-08,Amazon Marketplace,Shopping,133.41,Shopping purchase at Amazon Marketplace
+TX-0349,2025-08-08,Amtrak Rail,Travel,19.89,Travel purchase at Amtrak Rail
+TX-0350,2025-08-08,Blue Bottle Coffee,Dining,36.99,Dining purchase at Blue Bottle Coffee
+TX-0351,2025-08-09,FiberNet ISP,Utilities,150.1,Utilities purchase at FiberNet ISP
+TX-0352,2025-08-09,Green Bowl,Dining,63.33,Dining purchase at Green Bowl
+TX-0353,2025-08-10,Noodle House,Dining,60.68,Dining purchase at Noodle House
+TX-0354,2025-08-10,SpotTune Music,Subscriptions,13.29,Subscriptions purchase at SpotTune Music
+TX-0355,2025-08-11,Dental Care Plus,Health,100.87,Health purchase at Dental Care Plus
+TX-0356,2025-08-11,Green Bowl,Dining,39.27,Dining purchase at Green Bowl
+TX-0357,2025-08-11,Uniqlo,Shopping,64.37,Shopping purchase at Uniqlo
+TX-0358,2025-08-12,Uber Rides,Travel,39.09,Travel purchase at Uber Rides
+TX-0359,2025-08-13,ConEdison Electric,Utilities,92.68,Utilities purchase at ConEdison Electric
+TX-0360,2025-08-13,FitClub Gym,Subscriptions,40.44,Subscriptions purchase at FitClub Gym
+TX-0361,2025-08-14,CloudDrive Pro,Subscriptions,36.36,Subscriptions purchase at CloudDrive Pro
+TX-0362,2025-08-15,Trader Joe's,Groceries,116.97,Groceries purchase at Trader Joe's
+TX-0363,2025-08-17,Metro Transit,Travel,53.01,Travel purchase at Metro Transit
+TX-0364,2025-08-17,Target,Shopping,133.48,Shopping purchase at Target
+TX-0365,2025-08-17,Whole Foods Market,Groceries,144.43,Groceries purchase at Whole Foods Market
+TX-0366,2025-08-18,Trader Joe's,Groceries,144.72,Groceries purchase at Trader Joe's
+TX-0367,2025-08-19,Marriott Hotels,Travel,940.0,Planted month-8 Travel spike hotel
+TX-0368,2025-08-20,Trader Joe's,Groceries,106.42,Groceries purchase at Trader Joe's
+TX-0369,2025-08-21,Green Bowl,Dining,65.84,Dining purchase at Green Bowl
+TX-0370,2025-08-21,Wellness Clinic,Health,92.31,Health purchase at Wellness Clinic
+TX-0371,2025-08-22,Amtrak Rail,Travel,75.57,Travel purchase at Amtrak Rail
+TX-0372,2025-08-22,Target,Shopping,76.58,Shopping purchase at Target
+TX-0373,2025-08-23,Metro Transit,Travel,86.36,Travel purchase at Metro Transit
+TX-0374,2025-08-23,Trader Joe's,Groceries,109.97,Groceries purchase at Trader Joe's
+TX-0375,2025-08-24,City Bistro,Dining,22.43,Dining purchase at City Bistro
+TX-0376,2025-08-27,Trader Joe's,Groceries,87.47,Groceries purchase at Trader Joe's
+TX-0377,2025-08-28,FreshMart,Groceries,121.26,Groceries purchase at FreshMart
+TX-0378,2025-08-28,Green Bowl,Dining,42.39,Dining purchase at Green Bowl
+TX-0379,2025-08-29,Noodle House,Dining,56.93,Dining purchase at Noodle House
+TX-0380,2025-08-29,Whole Foods Market,Groceries,123.42,Groceries purchase at Whole Foods Market
+TX-0381,2025-08-30,Blue Bottle Coffee,Dining,21.57,Dining purchase at Blue Bottle Coffee
+TX-0382,2025-08-30,Trader Joe's,Groceries,53.19,Groceries purchase at Trader Joe's
+TX-0383,2025-08-30,Uber Rides,Travel,76.04,Travel purchase at Uber Rides
+TX-0384,2025-08-31,Blue Bottle Coffee,Dining,35.46,Dining purchase at Blue Bottle Coffee
+TX-0385,2025-08-31,Whole Foods Market,Groceries,118.34,Groceries purchase at Whole Foods Market
+TX-0386,2025-09-01,Noodle House,Dining,48.58,Dining purchase at Noodle House
+TX-0387,2025-09-01,Oakwood Properties,Rent,1650.0,Rent purchase at Oakwood Properties
+TX-0388,2025-09-02,Amazon Marketplace,Shopping,115.4,Shopping purchase at Amazon Marketplace
+TX-0389,2025-09-02,Amtrak Rail,Travel,63.28,Travel purchase at Amtrak Rail
+TX-0390,2025-09-02,Metro Transit,Travel,40.49,Travel purchase at Metro Transit
+TX-0391,2025-09-05,Amazon Marketplace,Shopping,91.45,Shopping purchase at Amazon Marketplace
+TX-0392,2025-09-05,StreamFlix,Subscriptions,52.51,Subscriptions purchase at StreamFlix
+TX-0393,2025-09-05,Trader Joe's,Groceries,48.79,Groceries purchase at Trader Joe's
+TX-0394,2025-09-07,Target,Shopping,27.61,Shopping purchase at Target
+TX-0395,2025-09-07,Uniqlo,Shopping,77.08,Shopping purchase at Uniqlo
+TX-0396,2025-09-07,Whole Foods Market,Groceries,109.11,Groceries purchase at Whole Foods Market
+TX-0397,2025-09-09,Amazon Marketplace,Shopping,136.14,Shopping purchase at Amazon Marketplace
+TX-0398,2025-09-09,Blue Bottle Coffee,Dining,24.54,Dining purchase at Blue Bottle Coffee
+TX-0399,2025-09-09,Green Bowl,Dining,62.22,Dining purchase at Green Bowl
+TX-0400,2025-09-09,Target,Shopping,69.38,Shopping purchase at Target
+TX-0401,2025-09-10,Blue Bottle Coffee,Dining,53.99,Dining purchase at Blue Bottle Coffee
+TX-0402,2025-09-10,City Bistro,Dining,67.09,Dining purchase at City Bistro
+TX-0403,2025-09-10,Green Bowl,Dining,45.69,Dining purchase at Green Bowl
+TX-0404,2025-09-10,Whole Foods Market,Groceries,120.57,Groceries purchase at Whole Foods Market
+TX-0405,2025-09-11,FreshMart,Groceries,43.53,Groceries purchase at FreshMart
+TX-0406,2025-09-11,FreshMart,Groceries,121.59,Groceries purchase at FreshMart
+TX-0407,2025-09-11,Whole Foods Market,Groceries,80.49,Groceries purchase at Whole Foods Market
+TX-0408,2025-09-13,CVS Pharmacy,Health,99.4,Health purchase at CVS Pharmacy
+TX-0409,2025-09-14,FreshMart,Groceries,86.34,Groceries purchase at FreshMart
+TX-0410,2025-09-14,Target,Shopping,65.47,Shopping purchase at Target
+TX-0411,2025-09-15,Blue Bottle Coffee,Dining,48.62,Dining purchase at Blue Bottle Coffee
+TX-0412,2025-09-15,FitClub Gym,Subscriptions,32.76,Subscriptions purchase at FitClub Gym
+TX-0413,2025-09-15,Wellness Clinic,Health,49.22,Health purchase at Wellness Clinic
+TX-0414,2025-09-16,Whole Foods Market,Groceries,111.12,Groceries purchase at Whole Foods Market
+TX-0415,2025-09-17,ConEdison Electric,Utilities,89.51,Utilities purchase at ConEdison Electric
+TX-0416,2025-09-17,FiberNet ISP,Utilities,116.99,Utilities purchase at FiberNet ISP
+TX-0417,2025-09-17,Trader Joe's,Groceries,66.64,Groceries purchase at Trader Joe's
+TX-0418,2025-09-18,Green Bowl,Dining,41.29,Dining purchase at Green Bowl
+TX-0419,2025-09-18,Noodle House,Dining,63.56,Dining purchase at Noodle House
+TX-0420,2025-09-18,Uber Rides,Travel,58.14,Travel purchase at Uber Rides
+TX-0421,2025-09-18,Whole Foods Market,Groceries,67.31,Groceries purchase at Whole Foods Market
+TX-0422,2025-09-18,Whole Foods Market,Groceries,124.8,Planted duplicate base charge
+TX-0423,2025-09-19,Whole Foods Market,Groceries,124.8,Planted duplicate #3 (1 day later)
+TX-0424,2025-09-21,Green Bowl,Dining,61.96,Dining purchase at Green Bowl
+TX-0425,2025-09-22,SpotTune Music,Subscriptions,28.63,Subscriptions purchase at SpotTune Music
+TX-0426,2025-09-24,Metro Transit,Travel,24.03,Travel purchase at Metro Transit
+TX-0427,2025-09-26,City Bistro,Dining,74.21,Dining purchase at City Bistro
+TX-0428,2025-09-26,CloudDrive Pro,Subscriptions,36.64,Subscriptions purchase at CloudDrive Pro
+TX-0429,2025-09-26,Metro Transit,Travel,52.18,Travel purchase at Metro Transit
+TX-0430,2025-09-27,Trader Joe's,Groceries,138.29,Groceries purchase at Trader Joe's
+TX-0431,2025-09-29,City Bistro,Dining,17.47,Dining purchase at City Bistro
+TX-0432,2025-09-29,Green Bowl,Dining,21.44,Dining purchase at Green Bowl
+TX-0433,2025-09-29,Trader Joe's,Groceries,71.9,Groceries purchase at Trader Joe's
+TX-0434,2025-09-30,Metro Water & Sewer,Utilities,100.52,Utilities purchase at Metro Water & Sewer
+TX-0435,2025-10-01,Oakwood Properties,Rent,1650.0,Rent purchase at Oakwood Properties
+TX-0436,2025-10-01,Uber Rides,Travel,69.82,Travel purchase at Uber Rides
+TX-0437,2025-10-01,Wellness Clinic,Health,46.93,Health purchase at Wellness Clinic
+TX-0438,2025-10-02,FitClub Gym,Subscriptions,41.68,Subscriptions purchase at FitClub Gym
+TX-0439,2025-10-03,Amazon Marketplace,Shopping,96.02,Shopping purchase at Amazon Marketplace
+TX-0440,2025-10-03,Green Bowl,Dining,64.16,Dining purchase at Green Bowl
+TX-0441,2025-10-03,Noodle House,Dining,16.65,Dining purchase at Noodle House
+TX-0442,2025-10-05,FreshMart,Groceries,43.1,Groceries purchase at FreshMart
+TX-0443,2025-10-05,Uber Rides,Travel,34.7,Travel purchase at Uber Rides
+TX-0444,2025-10-05,Whole Foods Market,Groceries,47.2,Groceries purchase at Whole Foods Market
+TX-0445,2025-10-05,Whole Foods Market,Groceries,108.76,Groceries purchase at Whole Foods Market
+TX-0446,2025-10-06,CVS Pharmacy,Health,82.46,Health purchase at CVS Pharmacy
+TX-0447,2025-10-06,Green Bowl,Dining,59.7,Dining purchase at Green Bowl
+TX-0448,2025-10-06,Uniqlo,Shopping,34.14,Shopping purchase at Uniqlo
+TX-0449,2025-10-08,Blue Bottle Coffee,Dining,70.49,Dining purchase at Blue Bottle Coffee
+TX-0450,2025-10-08,CloudDrive Pro,Subscriptions,50.41,Subscriptions purchase at CloudDrive Pro
+TX-0451,2025-10-08,FiberNet ISP,Utilities,129.07,Utilities purchase at FiberNet ISP
+TX-0452,2025-10-08,Trader Joe's,Groceries,133.4,Groceries purchase at Trader Joe's
+TX-0453,2025-10-09,Target,Shopping,65.26,Shopping purchase at Target
+TX-0454,2025-10-10,Blue Bottle Coffee,Dining,23.05,Dining purchase at Blue Bottle Coffee
+TX-0455,2025-10-10,Blue Bottle Coffee,Dining,28.46,Dining purchase at Blue Bottle Coffee
+TX-0456,2025-10-10,Trader Joe's,Groceries,140.86,Groceries purchase at Trader Joe's
+TX-0457,2025-10-11,Noodle House,Dining,58.9,Dining purchase at Noodle House
+TX-0458,2025-10-11,StreamFlix,Subscriptions,26.49,Subscriptions purchase at StreamFlix
+TX-0459,2025-10-12,Apex Luxury Jewelers,Shopping,1250.0,Planted first-time high-value vendor #1
+TX-0460,2025-10-12,Blue Bottle Coffee,Dining,63.33,Dining purchase at Blue Bottle Coffee
+TX-0461,2025-10-13,Green Bowl,Dining,17.3,Dining purchase at Green Bowl
+TX-0462,2025-10-15,Noodle House,Dining,74.43,Dining purchase at Noodle House
+TX-0463,2025-10-15,SpotTune Music,Subscriptions,31.68,Subscriptions purchase at SpotTune Music
+TX-0464,2025-10-15,Whole Foods Market,Groceries,103.28,Groceries purchase at Whole Foods Market
+TX-0465,2025-10-16,Metro Transit,Travel,21.36,Travel purchase at Metro Transit
+TX-0466,2025-10-16,Whole Foods Market,Groceries,133.82,Groceries purchase at Whole Foods Market
+TX-0467,2025-10-17,Trader Joe's,Groceries,59.6,Groceries purchase at Trader Joe's
+TX-0468,2025-10-18,City Bistro,Dining,51.62,Dining purchase at City Bistro
+TX-0469,2025-10-19,Metro Water & Sewer,Utilities,108.79,Utilities purchase at Metro Water & Sewer
+TX-0470,2025-10-19,Noodle House,Dining,34.52,Dining purchase at Noodle House
+TX-0471,2025-10-19,Target,Shopping,134.25,Shopping purchase at Target
+TX-0472,2025-10-22,Green Bowl,Dining,68.76,Dining purchase at Green Bowl
+TX-0473,2025-10-25,Amtrak Rail,Travel,104.56,Travel purchase at Amtrak Rail
+TX-0474,2025-10-25,Metro Transit,Travel,79.08,Travel purchase at Metro Transit
+TX-0475,2025-10-27,ConEdison Electric,Utilities,93.1,Utilities purchase at ConEdison Electric
+TX-0476,2025-10-27,Dental Care Plus,Health,49.11,Health purchase at Dental Care Plus
+TX-0477,2025-10-28,FreshMart,Groceries,134.05,Groceries purchase at FreshMart
+TX-0478,2025-10-28,Target,Shopping,106.93,Shopping purchase at Target
+TX-0479,2025-10-29,Whole Foods Market,Groceries,45.47,Groceries purchase at Whole Foods Market
+TX-0480,2025-10-31,Uber Rides,Travel,96.5,Travel purchase at Uber Rides
+TX-0481,2025-11-01,Amazon Marketplace,Shopping,151.56,Shopping purchase at Amazon Marketplace
+TX-0482,2025-11-01,Oakwood Properties,Rent,1650.0,Rent purchase at Oakwood Properties
+TX-0483,2025-11-01,Whole Foods Market,Groceries,129.04,Groceries purchase at Whole Foods Market
+TX-0484,2025-11-03,City Bistro,Dining,17.08,Dining purchase at City Bistro
+TX-0485,2025-11-05,Blue Bottle Coffee,Dining,73.43,Dining purchase at Blue Bottle Coffee
+TX-0486,2025-11-05,FreshMart,Groceries,58.79,Groceries purchase at FreshMart
+TX-0487,2025-11-06,City Bistro,Dining,23.61,Dining purchase at City Bistro
+TX-0488,2025-11-06,Metro Water & Sewer,Utilities,101.53,Utilities purchase at Metro Water & Sewer
+TX-0489,2025-11-07,Uber Rides,Travel,60.56,Travel purchase at Uber Rides
+TX-0490,2025-11-08,Amazon Marketplace,Shopping,140.92,Shopping purchase at Amazon Marketplace
+TX-0491,2025-11-08,Summit Alpine Resort,Travel,1680.0,Planted first-time high-value vendor #2
+TX-0492,2025-11-08,Uber Rides,Travel,85.14,Travel purchase at Uber Rides
+TX-0493,2025-11-11,Dental Care Plus,Health,31.72,Health purchase at Dental Care Plus
+TX-0494,2025-11-11,FreshMart,Groceries,61.95,Groceries purchase at FreshMart
+TX-0495,2025-11-11,Trader Joe's,Groceries,86.88,Groceries purchase at Trader Joe's
+TX-0496,2025-11-11,Trader Joe's,Groceries,122.25,Groceries purchase at Trader Joe's
+TX-0497,2025-11-12,City Bistro,Dining,50.82,Dining purchase at City Bistro
+TX-0498,2025-11-12,City Bistro,Dining,57.08,Dining purchase at City Bistro
+TX-0499,2025-11-13,Noodle House,Dining,43.96,Dining purchase at Noodle House
+TX-0500,2025-11-13,Trader Joe's,Groceries,123.14,Groceries purchase at Trader Joe's
+TX-0501,2025-11-15,Amazon Marketplace,Shopping,65.97,Shopping purchase at Amazon Marketplace
+TX-0502,2025-11-15,Target,Shopping,112.04,Shopping purchase at Target
+TX-0503,2025-11-16,FreshMart,Groceries,52.78,Groceries purchase at FreshMart
+TX-0504,2025-11-16,Green Bowl,Dining,28.04,Dining purchase at Green Bowl
+TX-0505,2025-11-16,StreamFlix,Subscriptions,36.3,Subscriptions purchase at StreamFlix
+TX-0506,2025-11-16,Uber Rides,Travel,24.06,Travel purchase at Uber Rides
+TX-0507,2025-11-17,FiberNet ISP,Utilities,129.9,Utilities purchase at FiberNet ISP
+TX-0508,2025-11-18,Amtrak Rail,Travel,44.14,Travel purchase at Amtrak Rail
+TX-0509,2025-11-18,Blue Bottle Coffee,Dining,22.01,Dining purchase at Blue Bottle Coffee
+TX-0510,2025-11-19,City Bistro,Dining,52.08,Dining purchase at City Bistro
+TX-0511,2025-11-20,FreshMart,Groceries,83.74,Groceries purchase at FreshMart
+TX-0512,2025-11-20,FreshMart,Groceries,127.62,Groceries purchase at FreshMart
+TX-0513,2025-11-21,Uniqlo,Shopping,42.26,Shopping purchase at Uniqlo
+TX-0514,2025-11-21,Whole Foods Market,Groceries,135.88,Groceries purchase at Whole Foods Market
+TX-0515,2025-11-22,CloudDrive Pro,Subscriptions,44.02,Subscriptions purchase at CloudDrive Pro
+TX-0516,2025-11-22,Metro Transit,Travel,28.69,Travel purchase at Metro Transit
+TX-0517,2025-11-22,Noodle House,Dining,34.98,Dining purchase at Noodle House
+TX-0518,2025-11-22,SpotTune Music,Subscriptions,30.35,Subscriptions purchase at SpotTune Music
+TX-0519,2025-11-23,Blue Bottle Coffee,Dining,38.49,Dining purchase at Blue Bottle Coffee
+TX-0520,2025-11-24,CVS Pharmacy,Health,121.68,Health purchase at CVS Pharmacy
+TX-0521,2025-11-24,City Bistro,Dining,68.03,Dining purchase at City Bistro
+TX-0522,2025-11-24,FreshMart,Groceries,85.47,Groceries purchase at FreshMart
+TX-0523,2025-11-27,ConEdison Electric,Utilities,123.17,Utilities purchase at ConEdison Electric
+TX-0524,2025-11-27,Uber Rides,Travel,36.18,Travel purchase at Uber Rides
+TX-0525,2025-11-28,Noodle House,Dining,63.95,Dining purchase at Noodle House
+TX-0526,2025-11-28,Wellness Clinic,Health,121.46,Health purchase at Wellness Clinic
+TX-0527,2025-11-29,Blue Bottle Coffee,Dining,38.49,Dining purchase at Blue Bottle Coffee
+TX-0528,2025-11-30,FitClub Gym,Subscriptions,34.19,Subscriptions purchase at FitClub Gym
+TX-0529,2025-11-30,FreshMart,Groceries,65.61,Groceries purchase at FreshMart
+TX-0530,2025-11-30,Green Bowl,Dining,69.36,Dining purchase at Green Bowl
+TX-0531,2025-12-01,FreshMart,Groceries,65.72,Groceries purchase at FreshMart
+TX-0532,2025-12-01,Oakwood Properties,Rent,1650.0,Rent purchase at Oakwood Properties
+TX-0533,2025-12-02,Trader Joe's,Groceries,69.95,Groceries purchase at Trader Joe's
+TX-0534,2025-12-02,Uniqlo,Shopping,131.62,Shopping purchase at Uniqlo
+TX-0535,2025-12-04,Blue Bottle Coffee,Dining,74.12,Dining purchase at Blue Bottle Coffee
+TX-0536,2025-12-05,Amtrak Rail,Travel,24.74,Travel purchase at Amtrak Rail
+TX-0537,2025-12-05,Blue Bottle Coffee,Dining,63.37,Dining purchase at Blue Bottle Coffee
+TX-0538,2025-12-06,FitClub Gym,Subscriptions,20.12,Subscriptions purchase at FitClub Gym
+TX-0539,2025-12-06,Green Bowl,Dining,31.32,Dining purchase at Green Bowl
+TX-0540,2025-12-07,Green Bowl,Dining,23.12,Dining purchase at Green Bowl
+TX-0541,2025-12-07,Target,Shopping,111.49,Shopping purchase at Target
+TX-0542,2025-12-08,City Bistro,Dining,73.31,Dining purchase at City Bistro
+TX-0543,2025-12-08,FreshMart,Groceries,54.04,Groceries purchase at FreshMart
+TX-0544,2025-12-09,CVS Pharmacy,Health,31.09,Health purchase at CVS Pharmacy
+TX-0545,2025-12-09,Wellness Clinic,Health,70.55,Health purchase at Wellness Clinic
+TX-0546,2025-12-10,FiberNet ISP,Utilities,72.14,Utilities purchase at FiberNet ISP
+TX-0547,2025-12-11,ConEdison Electric,Utilities,1150.0,Planted extreme outlier #3 (Utilities)
+TX-0548,2025-12-11,Target,Shopping,109.36,Shopping purchase at Target
+TX-0549,2025-12-12,Whole Foods Market,Groceries,135.96,Groceries purchase at Whole Foods Market
+TX-0550,2025-12-14,City Bistro,Dining,74.06,Dining purchase at City Bistro
+TX-0551,2025-12-14,Uniqlo,Shopping,157.62,Shopping purchase at Uniqlo
+TX-0552,2025-12-15,Blue Bottle Coffee,Dining,49.74,Dining purchase at Blue Bottle Coffee
+TX-0553,2025-12-17,Amtrak Rail,Travel,36.7,Travel purchase at Amtrak Rail
+TX-0554,2025-12-17,Amtrak Rail,Travel,91.7,Travel purchase at Amtrak Rail
+TX-0555,2025-12-17,City Bistro,Dining,48.65,Dining purchase at City Bistro
+TX-0556,2025-12-17,Green Bowl,Dining,23.9,Dining purchase at Green Bowl
+TX-0557,2025-12-17,SpotTune Music,Subscriptions,23.9,Subscriptions purchase at SpotTune Music
+TX-0558,2025-12-17,Trader Joe's,Groceries,75.52,Groceries purchase at Trader Joe's
+TX-0559,2025-12-18,City Bistro,Dining,36.59,Dining purchase at City Bistro
+TX-0560,2025-12-19,FreshMart,Groceries,56.26,Groceries purchase at FreshMart
+TX-0561,2025-12-19,Uber Rides,Travel,55.28,Travel purchase at Uber Rides
+TX-0562,2025-12-20,Whole Foods Market,Groceries,88.43,Groceries purchase at Whole Foods Market
+TX-0563,2025-12-23,Amtrak Rail,Travel,100.62,Travel purchase at Amtrak Rail
+TX-0564,2025-12-23,Blue Bottle Coffee,Dining,67.89,Dining purchase at Blue Bottle Coffee
+TX-0565,2025-12-23,FreshMart,Groceries,83.78,Groceries purchase at FreshMart
+TX-0566,2025-12-23,Green Bowl,Dining,30.81,Dining purchase at Green Bowl
+TX-0567,2025-12-24,Uniqlo,Shopping,148.56,Shopping purchase at Uniqlo
+TX-0568,2025-12-26,StreamFlix,Subscriptions,38.72,Subscriptions purchase at StreamFlix
+TX-0569,2025-12-26,Trader Joe's,Groceries,126.47,Groceries purchase at Trader Joe's
+TX-0570,2025-12-27,CloudDrive Pro,Subscriptions,35.69,Subscriptions purchase at CloudDrive Pro
+TX-0571,2025-12-27,Whole Foods Market,Groceries,107.17,Groceries purchase at Whole Foods Market
+TX-0572,2025-12-28,City Bistro,Dining,45.84,Dining purchase at City Bistro
+TX-0573,2025-12-28,Noodle House,Dining,48.3,Dining purchase at Noodle House
+TX-0574,2025-12-29,Amazon Marketplace,Shopping,131.72,Shopping purchase at Amazon Marketplace
+TX-0575,2025-12-29,Metro Transit,Travel,60.91,Travel purchase at Metro Transit
+TX-0576,2025-12-30,ConEdison Electric,Utilities,76.3,Utilities purchase at ConEdison Electric
+TX-0577,2025-12-30,Metro Water & Sewer,Utilities,118.59,Utilities purchase at Metro Water & Sewer
+TX-0578,2025-12-31,Amtrak Rail,Travel,61.23,Travel purchase at Amtrak Rail
+TX-0579,2025-12-31,Blue Bottle Coffee,Dining,35.5,Dining purchase at Blue Bottle Coffee
